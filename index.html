@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <title>Mini Spotify</title>
+</head>
+<body>
+    <h1 class="main-title">Mini Spotify</h1>
+
+    <!-- Aquí pondremos el reproductor -->
+    <div id ="player">
+        <!-- Imagen de la portada -->
+        <img id="cover" width="200">
+
+        <!-- Titulo de la cancion-->
+        <h2 id ="title"></h2>
+        <h3 id ="artist"></h3>
+
+        <!-- Controles de reproducción -->
+<div class="controls">
+  <button id="prev"><i class="fa-solid fa-backward-step"></i></button>
+  <button id="play" class="play-btn"><i class="fa-solid fa-play"></i></button>
+  <button id="next"><i class="fa-solid fa-forward-step"></i></button>
+</div>
+
+        <!-- el audio real-->
+         <audio id="audio"></audio>
+    </div>
+
+    <!-- Barra de progreso -->
+<input type="range" id="progress" value="0" min="0" max="100">
+
+
+    <script src="app.js"></script>
+    
+</body>
+</html>
